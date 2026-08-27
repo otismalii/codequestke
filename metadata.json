@@ -1,0 +1,6 @@
+{
+  "name": "CodeQuest",
+  "description": "Android-first, local-first coding education app with structured quests, sandboxed code practice, and offline mastery tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
